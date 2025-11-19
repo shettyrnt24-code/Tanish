@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chutiya Tanish 😂</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            color: #333;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 800px;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            margin: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%);
+            z-index: -1;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            color: #ff6b6b;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            font-weight: 700;
+            font-family: 'Comic Neue', cursive;
+        }
+
+        .message {
+            font-size: 2.2rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            color: #5a3e36;
+            font-weight: 500;
+            padding: 0 10px;
+        }
+
+        .laughing-emoji {
+            font-size: 3.5rem;
+            display: inline-block;
+            margin: 0 10px;
+            animation: bounce 1.5s infinite ease-in-out;
+            filter: drop-shadow(0 0 5px rgba(0,0,0,0.1));
+        }
+
+        .signature {
+            margin-top: 35px;
+            font-style: italic;
+            color: #8b5e3c;
+            font-size: 1.4rem;
+            font-family: 'Comic Neue', cursive;
+        }
+
+        /* Hearts coming from the side */
+        .hearts-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            color: #ff6b6b;
+            animation: flyIn linear forwards;
+            text-shadow: 0 0 8px rgba(255, 107, 107, 0.6);
+            opacity: 0.9;
+        }
+
+        @keyframes flyIn {
+            0% {
+                transform: translateX(-100px) translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateX(calc(100vw + 100px)) translateY(calc(100vh - 200px)) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-15px) scale(1.1); }
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            .message {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 40px 25px;
+            }
+            
+            .laughing-emoji {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .message {
+                font-size: 1.5rem;
+            }
+            
+            .container {
+                padding: 30px 20px;
+            }
+            
+            .laughing-emoji {
+                font-size: 2.3rem;
+            }
+        }
+    </style>
+</head>
+<body
